@@ -1,0 +1,40 @@
+Empezando ejecucion con 3000 secuencias de longitud 1000
+<ipython-input-1-723f890d0381>:37: RuntimeWarning: overflow encountered in scalar multiply
+  code = code * 4 + b
+3000 sequences x 1000 bases -> 4,498,500 pairs
+K igual a 4
+numpy k-mer counts             1.837 s
+k-mer matrix: (3000, 256)
+K igual a 6
+numpy k-mer counts             4.020 s
+k-mer matrix: (3000, 4096)
+Tiempo medio con CuPy y copia, para K-mers de longitud 4: 1.627 ms
+Tiempo medio con CuPy y copia, para K-mers de longitud 6: 1.211 ms
+Tiempo medio con CuPy y sin copia, para K-mers de longitud 4: 1.303 ms
+Tiempo medio con CuPy y sin copia, para K-mers de longitud 6: 0.900 ms
+Tiempo medio con Pytorch y copia, para K-mers de longitud 4: 1.371 ms
+Tiempo medio con Pytorch y copia, para K-mers de longitud 6: 1.729 ms
+Tiempo medio con Pytorch y sin copia, para K-mers de longitud 4: 1.080 ms
+Tiempo medio con Pytorch y sin copia, para K-mers de longitud 6: 1.446 ms
+
+Terminada ejecucion con 3000 secuencias de longitud 1000
+
+Empezando ejecucion con 300 secuencias de longitud 10000
+<ipython-input-1-723f890d0381>:37: RuntimeWarning: overflow encountered in scalar multiply
+  code = code * 4 + b
+300 sequences x 10000 bases -> 44,850 pairs
+K igual a 4
+numpy k-mer counts             1.858 s
+k-mer matrix: (300, 256)
+K igual a 6
+numpy k-mer counts             4.074 s
+k-mer matrix: (300, 4096)
+Tiempo medio con CuPy y copia, para K-mers de longitud 4: 1.916 ms
+Tiempo medio con CuPy y copia, para K-mers de longitud 6: 1.546 ms
+Tiempo medio con CuPy y sin copia, para K-mers de longitud 4: 1.432 ms
+Tiempo medio con CuPy y sin copia, para K-mers de longitud 6: 1.068 ms
+Tiempo medio con Pytorch y copia, para K-mers de longitud 4: 1.366 ms
+Tiempo medio con Pytorch y copia, para K-mers de longitud 6: 1.729 ms
+Tiempo medio con Pytorch y sin copia, para K-mers de longitud 4: 1.082 ms
+Tiempo medio con Pytorch y sin copia, para K-mers de longitud 6: 1.449 ms
+Terminanda ejecucion con 300 secuencias de longitud 10000
