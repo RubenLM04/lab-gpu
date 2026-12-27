@@ -1,0 +1,6 @@
+1000 sequences x 10000 bases -> 499,500 pairs
+Hamming numpy (CPU)          465.728 s
+Tiempo medio con CuPy y copia: 132.467 ms
+Tiempo medio con CuPy y sin copia: 130.729 ms
+Tiempo medio con PyTorch y copia: 262.129 ms
+Tiempo medio con PyTorch y sin copia: 261.423 ms

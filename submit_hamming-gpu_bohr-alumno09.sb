@@ -1,0 +1,16 @@
+#!/bin/bash
+#SBATCH -p hpc-bio-bohr-excl
+#SBATCH --chdir=/home/alumno09/lab6-gpu
+#SBATCH -J lab6-job
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=1
+#SBATCH --mail-type=END
+#SBATCH --mail-user=r.lopezmunoz@um.es
+
+module load anaconda/2025.06
+module load cuda/12.3
+
+ipython ./hamming-gpu-alumno09.ipynb -- --n 1000 --length 10000
+
+module unload anaconda/2025.06
+module unload cuda/12.3
